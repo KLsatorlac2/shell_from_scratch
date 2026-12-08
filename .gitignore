@@ -77,3 +77,32 @@ vendor/
 # 数据库文件
 *.db
 *.sqlite
+
+# 如果你使用版本控制工具管理不同版本
+versions/
+backup/
+
+# 如果你有Shell脚本编译或打包的输出
+dist/
+build/
+*.tar
+*.zip
+
+# 特定的编辑器插件目录
+.idea/
+.spyderproject
+.spyproject
+
+# 二进制文件
+bin/
+obj/
+
+# 特定的测试覆盖率文件
+.coverage
+htmlcov/
+.nyc_output/
+
+# 其他
+*.pid
+*.seed
+*.pid.lock

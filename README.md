@@ -13,13 +13,13 @@
 ## 🗂️ 目录结构
 ```bash
 shell-from-scratch/
-├── lesson1/                  # 基础入门
+├── get_started/                  # 基础入门
 │   ├── annotation.sh         # 注释使用
 │   ├── command.sh            # 内置命令与外部命令
 │   ├── exit.sh               # 退出码
 │   ├── showargs.sh           # 常用变量与显示参数
 │   └── ...
-├── lesson.../
+├── .../
 │   └── ...
 └── README.md                 # 本文件
 ```
@@ -32,14 +32,14 @@ cd shell_from_scratch
 ### 2. 运行第一个脚本
 ```bash
 # 给脚本添加执行权限
-chmod +x lesson1/showargs.sh
+chmod +x get_started/showargs.sh
 # 运行脚本
-./lesson1/showargs.sh
+./get_started/showargs.sh
 # 或者使用bash解释器直接运行
-bash lesson1/showargs.sh
+bash get_started/showargs.sh
 ```
 ### 3. 开始你的学习之旅
-从 `lesson1/` 目录开始，按照编号顺序学习，每个脚本都有详细的注释和说明。
+从 `get_started/` 目录开始，按照编号顺序学习，每个脚本都有详细的注释和说明。
 
 ## 🛠️ 常用命令速查
 <details>
